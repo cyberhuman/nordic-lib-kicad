@@ -633,5 +633,11 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "79cc5435-eca2-4046-8d54-9cf0b235ba37")
 	)
+	(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_hlord2000_nordic-lib-kicad/nordic-lib-kicad-nrf54l.3dshapes/Nordic_CSP-61_3.017x2.4313mm_Layout10x8_P0.325mm_Offcenter.step"
+		(hide yes)
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 	(embedded_fonts no)
 )
